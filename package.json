@@ -1,0 +1,16 @@
+{
+  "name": "esp32-web-led-control",
+  "version": "1.0.0",
+  "description": "Web dashboard and API for requesting ESP32 LED state changes",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["esp32", "led", "express", "iot"],
+  "author": "Namana P Chowdri",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
